@@ -10,7 +10,9 @@ namespace prymaquinaexpendedora
     {
         static void Main(string[] args)
         {
-            
+            ///¿Por qué elegiste esos tipos de datos específicos para el precio y el inventario?=los eligi por que se me isieron correctos como el decimal para presio ya que es dinero y decimal es mas presiso,el int para el inventario por que se manejan numeros enteros como una cocacola  o dos jarritos son numeros enteros
+            ///¿Cómo aplicaste el encapsulamiento para evitar que el menú principal altere el inventario de un producto directamente sin pasar por las reglas de validación?=yo utilice atrivutos privados 
+
 
             producto jarritos = new producto("jarrito",12,27);
             producto cocacola = new producto("cocacola",17,37);
